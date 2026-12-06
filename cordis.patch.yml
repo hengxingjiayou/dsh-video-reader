@@ -1,0 +1,12 @@
+# ============================================================================
+# dsh-video-reader —— DSH bundle patch
+# ============================================================================
+# 本地开发：
+#   dsh plugin --profile <profile> add "link:D:/user/video-reader"
+# 发布后：
+#   dsh plugin --profile <profile> add dsh-video-reader
+# ============================================================================
+
+- insert:
+    - id: dsh-video-reader
+      name: dsh-video-reader

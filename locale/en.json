@@ -1,0 +1,7 @@
+{
+    "meta":  {
+                 "detail":  "docs/DETAIL.md",
+                 "title":  "Read videos as text",
+                 "description":  "OCR the on-screen text, transcribe the audio, and index each episode. Built for visual novels and flying-caption trials; everything runs locally and the index costs nothing."
+             }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "dsh-video-reader",
+  "version": "0.1.0",
+  "description": "Read videos without watching: screen-text OCR (visual novel / Danganronpa-style), audio transcription, and a per-episode plot index. Local-first, no API key needed for indexing.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "video",
+    "ocr",
+    "transcribe",
+    "bilibili"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "py",
+    "tests",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "DESIGN.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,4 @@
+﻿node_modules/
+py/__pycache__/
+*.log
+.DS_Store
