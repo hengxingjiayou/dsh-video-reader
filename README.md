@@ -1,8 +1,12 @@
 # dsh-video-reader
 
+看视频：把画面文字 OCR、声音转写、整理成每集索引（DSH 插件）
+
 Turn a video into text you can read: **on-screen text OCR**, **audio transcription**, and a **per-episode index** — all local.
 
 Made for the kind of video where the story lives in text boxes or flying captions (visual novels, Danganronpa-style trials), and for long episodes where you would rather read a script than watch.
+
+> 一开始是为我家那条鱼做的：她要陪我看几十集的推理游戏录像，靠音频听不完，靠截图看不过来。后来发现这东西对谁都适用，就整理成一个插件。
 
 ## Tools
 
